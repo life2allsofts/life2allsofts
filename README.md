@@ -23,9 +23,9 @@
 
 | Project | Tech | Live Demo | Highlights |
 |---------|------|-----------|------------|
-| **[ITA-Cadastral-Studio](https://github.com/life2allsofts/ITA-Cadastral-Studio)** | React, TypeScript, Leaflet, Proj4js, Vite | [🌐 Live Demo](https://ita-Cadastral-Studio.vercel.app/) | Web-based platform that generates Ghana Technical Guidelines (2008)-formatted cadastral plans which are subject to licensed surveyor review. Accepts Ghana Grid (EPSG:2136) and WGS84 coordinates (incl. Google Earth) via manual entry or CSV, or captures corners via map digitisation or mobile GNSS. Exports PDF/PNG and DXF. |
+| **[ITA-Cadastral-Studio](https://github.com/life2allsofts/ITA-Cadastral-Studio)** | React, TypeScript, Leaflet, Proj4js, Vite | [🌐 Live Demo](https://ita-Cadastral-Studio.vercel.app/) | Web-based platform that generates Ghana Technical Guidelines (2008)-formatted cadastral plans which are subject to licensed surveyor review. Accepts Ghana Grid (EPSG:2136) and WGS84 coordinates (incl. Google Earth) via manual entry or CSV, or captures corners via map digitisation or mobile GNSS. Exports PDF/PNG and DXF. 103 tests.|
 | **[Gh-CORS-Checker](https://github.com/life2allsofts)** | React, TypeScript, GIS | [🌐 Live Demo](https://tetteh-apotey-gh-cors-checker.vercel.app/) | CORS discovery, geodetic baseline analyzer & spatial inspection platform for Ghana |
-| **[AI Ghana Grid Converter](https://github.com/life2allsofts/AI-Ghana-Coordinate-Converter)** | Python, Flask, ML | [🌐 Live Demo](https://tetteh-apotey-ai-ghana-coordinate-converter.hf.space) | 3 AI models, 96 tests |
+| **[AI Ghana Grid Converter](https://github.com/life2allsofts/AI-Ghana-Coordinate-Converter)** | Python, Flask, ML | [🌐 Live Demo](https://tetteh-apotey-ai-ghana-coordinate-converter.hf.space) | Professional Coordinate Conversion with Machine Learning Validation. 3 AI models, 96 tests. |
 | **[ITA-Gh-Surveyor GPS](https://github.com/life2allsofts/ita_gh_surveyor_gps)** | Flutter, GIS | 📱 Coming to Play Store | Professional surveying suite with KML export |
 
 ---
